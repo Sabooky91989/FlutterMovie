@@ -1,0 +1,35 @@
+name: fluttermovie
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # เพิ่มส่วนของ assets ที่นี่
+  assets:
+    - assets/images/poster_captain.jpg
+    - assets/images/poster_indiana.jpg
+    - assets/images/poster_johnwick.jpg
+    - assets/images/poster_krasue.jpg
+    - assets/images/poster_lhan.jpg
+    - assets/images/poster_minecraft.jpg
+    - assets/images/poster_satu.jpg
+    - assets/images/poster_teng.jpg
+    - assets/images/poster_transformer.jpg
+    - assets/images/poster_wainum.jpg
